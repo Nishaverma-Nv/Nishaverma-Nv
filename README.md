@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/github-banner.png" width="100%" alt="Nisha Verma GitHub Banner"/>
+<img src="./assets/github-banner-new.png" width="100%" alt="Nisha Verma GitHub Banner"/>
 
 <br/>
 
@@ -19,8 +19,6 @@
 ---
 
 ## 🌿 About Me
-
-<img align="right" width="260" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding Animation"/>
 
 I'm a Computer Science Engineering student passionate about **Web Development, Artificial Intelligence, and Software Development.**
 
